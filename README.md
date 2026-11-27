@@ -75,6 +75,7 @@ The servo starts at 90°. After each command the STM32 sends the current angle b
 ```
 ├── firmware/stm32/      # STM32CubeIDE project (Core/, .ioc)
 ├── firmware/esp32-cam/  # ESP32-CAM streaming code (Arduino)
+├── hmi/                 # Nextion HMI project file
 ├── cad/                 # 3D-printable HMI enclosure (STL)
 └── docs/images/         # Photos
 ```
@@ -82,8 +83,9 @@ The servo starts at 90°. After each command the STM32 sends the current angle b
 ## ▶️ How to Run
 
 1. **STM32:** Open `firmware/stm32` in STM32CubeIDE. The `Drivers/` folder is not included to keep the repository small; generate it from `stmnextion.ioc` (back up `main.c` first, because code generation may overwrite it). Build and flash with an ST-Link.
-2. **ESP32-CAM:** Open `camerakod.ino` in the Arduino IDE, enter your Wi-Fi name and password, select *AI Thinker ESP32-CAM* and upload.
-3. Open the serial monitor (115200 baud) to see the IP address, then go to `http://<IP>/stream` in a browser.
+2. **Nextion HMI:** Open the project in `hmi/` with Nextion Editor and upload it to the display.
+3. **ESP32-CAM:** Open `camerakod.ino` in the Arduino IDE, enter your Wi-Fi name and password, select *AI Thinker ESP32-CAM* and upload.
+4. Open the serial monitor (115200 baud) to see the IP address, then go to `http://<IP>/stream` in a browser.
 
 ## 📚 What I Learned
 
