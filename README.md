@@ -6,6 +6,8 @@ A camera platform with two servo axes (pan & tilt). A **Nextion touch display** 
 
 ![System photo](docs/images/setup.jpg)
 
+https://www.youtube.com/watch?v=rAPL9Kkxx7E 
+
 ## ✨ Features
 
 - Touch control panel designed in Nextion Editor
